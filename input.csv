@@ -1,0 +1,3 @@
+同期元ホスト,同期元メールアドレス,同期元パスワード,同期先ホスト,同期先メールアドレス,同期先パスワード
+hoge.fuga.example.com,hoge.fuga1@example.com,hogefuga1,foo.bar.example.com,foo.bar1@example.com,foobar1
+hoge.fuga.example.com,hoge.fuga2@example.com,hogefuga2,foo.bar.example.com,foo.bar2@example.com,foobar2
